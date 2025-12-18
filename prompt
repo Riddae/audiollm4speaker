@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "task": "Speaker Verification via Audio Large Language Models (ALLMs)",
+    "description": "Prompt templates for reformulating SV as an audio-based QA task."
+  },
+  "strategies": {
+    "separate": {
+      "strategy_name": "Separate",
+      "description": "The two segments are input as independent utterances.",
+      "audio_input_format": "Audio 1: [audio1], Audio 2: [audio2]",
+      "text_prompt": "Please determine whether the above two audio segments are from the same speaker or different speakers."
+    },
+    "concat": {
+      "strategy_name": "Concat",
+      "description": "The two segments are concatenated into a single utterance.",
+      "audio_input_format": "[audio1] || [audio2]",
+      "text_prompt": "Please determine how many speakers are present in this audio segment."
+    },
+    "concat_silence": {
+      "strategy_name": "Concat + Silence",
+      "description": "The two segments are concatenated with a 1-second silence interval inserted in between.",
+      "audio_input_format": "[audio1] || sil(1s) || [audio2]",
+      "text_prompt": "Please determine how many speakers are present in this audio segment."
+    },
+    "mix": {
+      "strategy_name": "Mix",
+      "description": "The two segments are mixed and overlaid to form a single utterance.",
+      "audio_input_format": "[audio1 ⊕ audio2]",
+      "text_prompt": "This audio segment is composed of two audio tracks mixed together. Please determine whether these two audio tracks are from the same speaker or different speakers."
+    }
+  }
+}
