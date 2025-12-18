@@ -91,7 +91,7 @@ This study utilizes the following publicly available datasets. Please refer to t
 
 * **3D-Speaker:**
     * **Repository:** [https://github.com/alibaba-damo-academy/3D-Speaker](https://github.com/alibaba-damo-academy/3D-Speaker)
-    * **ModelScope:** [https://modelscope.cn/models/damo/speech_3d-speaker_wespnet](https://modelscope.cn/models/damo/speech_3d-speaker_wespnet)
+    * **Dataset:** [https://3dspeaker.github.io/)
     * **Description:** Used for Device, Dialect, and Distance robustness evaluation.
 
 * **CN-Celeb (1 & 2):**
