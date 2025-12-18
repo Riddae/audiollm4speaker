@@ -76,3 +76,27 @@ For all datasets, audio pairs are formatted using the templates defined in `asse
 * **Verification Logic:**
     * **Separate/Mix Strategy:** The model answers "Yes" (Same Speaker) or "No" (Different Speakers).
     * **Concat Strategy:** The model answers "1" (One Speaker) or "2" (Two Speakers).
+ 
+
+
+---
+
+## 4. Dataset Availability
+
+This study utilizes the following publicly available datasets. Please refer to their official repositories for download instructions and licensing terms.
+
+* **VoxCeleb (1 & 2):**
+    * **Official Website:** [https://www.robots.ox.ac.uk/~vgg/data/voxceleb/](https://www.robots.ox.ac.uk/~vgg/data/voxceleb/)
+    * **Description:** Used for Age Robustness test sets (VoxCeleb1) and base training data (VoxCeleb2).
+
+* **3D-Speaker:**
+    * **Repository:** [https://github.com/alibaba-damo-academy/3D-Speaker](https://github.com/alibaba-damo-academy/3D-Speaker)
+    * **ModelScope:** [https://modelscope.cn/models/damo/speech_3d-speaker_wespnet](https://modelscope.cn/models/damo/speech_3d-speaker_wespnet)
+    * **Description:** Used for Device, Dialect, and Distance robustness evaluation.
+
+* **CN-Celeb (1 & 2):**
+    * **OpenSLR (CN-Celeb1):** [http://openslr.org/82/](http://openslr.org/82/)
+    * **OpenSLR (CN-Celeb2):** [http://openslr.org/82/](http://openslr.org/82/)
+    * **Description:** Used for Duration and Scene robustness evaluation.
+
+*Note: We strictly follow the usage policies and train/test splits defined by these datasets.*
