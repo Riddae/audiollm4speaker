@@ -1,5 +1,8 @@
 # audiollm4speaker
-Official implementation and data construction recipes for the ICASSP 2026 submission: "Can Audio Large Language Models Verify Speaker Identity?". Contains prompt templates, hard-pair mining strategies, and evaluation scripts.
+
+Official implementation and data construction recipes for our INTERSPEECH 2026 paper: [Adapting Audio Large Language Models for Speaker Verification](https://www.isca-archive.org/interspeech_2026/ren26c_interspeech.pdf).
+
+This repository provides prompt templates, rule-based hard pair sampling strategies, and evaluation scripts for adapting Audio Large Language Models (ALLMs) to both text-independent and text-dependent speaker verification.
 
 # Data Construction & Hard-Pair Mining Recipes
 
