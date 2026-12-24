@@ -6,7 +6,7 @@ This repository provides prompt templates, rule-based hard pair sampling strateg
 
 # Data Construction & Hard-Pair Mining Recipes
 
-This document details the exact recipes used to construct the **Multi-Dimensional Test Sets** and the **Fine-tuning Dataset** for the paper *"Can Audio Large Language Models Verify Speaker Identity?"*.
+This document details the exact recipes used to construct the **Multi-Dimensional Test Sets** and the **Fine-tuning Dataset** for the paper *"Adapting Audio Large Language Models for Speaker Verification"*.
 
 We designed these recipes to rigorously evaluate Audio Large Language Models (ALLMs) under challenging conditions, moving beyond simple random sampling.
 
